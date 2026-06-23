@@ -1,0 +1,14 @@
+# Security
+.env
+
+# Environments
+.venv
+venv/
+env/
+
+# Databases
+chroma_db/
+
+# Python Cache
+__pycache__/
+*.pyc

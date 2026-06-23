@@ -1,0 +1,26 @@
+{
+  "match_score": 25,
+  "matched_skills": [
+    "Python programming",
+    "Data analysis",
+    "Team collaboration",
+    "Project management"
+  ],
+  "missing_skills": [
+    "Conceptual ML knowledge",
+    "LLM APIs (Gemini, OpenAI)",
+    "Retrieval-Augmented Generation (RAG)",
+    "Vector databases (ChromaDB, Pinecone)",
+    "Pydantic frameworks",
+    "Docker",
+    "FastAPI",
+    "LangChain",
+    "LangGraph"
+  ],
+  "project_suggestions": [
+    "Develop a RAG-based chatbot using a public LLM API (e.g., OpenAI, Gemini) and a vector database (e.g., ChromaDB) to answer questions from a custom knowledge base.",
+    "Build a Python microservice for structured data extraction using Pydantic for validation, and containerize it with Docker for deployment.",
+    "Create an LLM application workflow using LangChain or LangGraph, demonstrating multi-step reasoning or agent capabilities."
+  ],
+  "resume_feedback": "Enhance your 'Academic Projects' section to explicitly detail the technologies used and the impact of your work. For instance, specify the Python libraries, data science techniques, or mobile development frameworks employed. Add a dedicated 'Technical Skills' section to clearly list all programming languages, tools, and frameworks you are proficient in, including any exposure to ML concepts or libraries. Quantify achievements where possible (e.g., 'Developed an Android application that improved X process by Y%'). Consider adding an 'Objective' or 'Summary' statement at the top to articulate your career goals and interest in AI engineering, highlighting your foundational Python skills."
+}

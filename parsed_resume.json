@@ -1,0 +1,31 @@
+{
+  "candidate_name": "REHAAN SHAIKH",
+  "email": "rehaan.shaikh24@pccoepune.org",
+  "phone": "+919834014327",
+  "skills": [
+    "Data analysis",
+    "Python programming",
+    "Mobile application development",
+    "Team collaboration",
+    "Project management"
+  ],
+  "work_history": [
+    {
+      "company": "Academic Projects",
+      "role": "Student",
+      "duration": "Ongoing",
+      "responsibilities": [
+        "Completed data science and Python courses featuring real-world projects",
+        "Collaborated with students to develop an Android application for college use"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "PCET's Pimpri Chichwad College of Engineering",
+      "degree": "Bachelors in Technology (Btech) in Engineering",
+      "timeline": "Expected in 04/2028",
+      "score": null
+    }
+  ]
+}

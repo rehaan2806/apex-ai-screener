@@ -1,0 +1,7 @@
+streamlit==1.32.0
+google-genai
+pymupdf4llm
+chromadb
+pydantic
+python-dotenv
+langgraph
